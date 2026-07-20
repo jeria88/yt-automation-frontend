@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="google-site-verification" content="YDYsc6png4rvo_4op3HocZx68kj8FfZunsYe5T9qt3U" />
+<title>yt-automation</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div id="login" class="login-wrap">
+  <div class="login-card">
+    <div class="brand">yt-automation</div>
+    <p class="sub">Sistema de automatización para canales de YouTube faceless</p>
+    <label>API Token</label>
+    <input id="token" type="password" placeholder="pegá tu token del backend" autocomplete="off">
+    <label>API Base URL <span class="hint">(backend en Oracle)</span></label>
+    <input id="apiBase" type="text" value="https://yt-automation.146.181.39.4.sslip.io" placeholder="https://tu-dominio-coolify/api">
+    <button id="loginBtn">Entrar</button>
+    <p id="loginErr" class="err"></p>
+    <p class="foot">Backend deployado en Oracle vía Coolify. Frontend en InfinityFree.</p>
+  </div>
+</div>
+
+<div id="app" class="app hidden">
+  <header class="topbar">
+    <div class="logo">yt-automation</div>
+    <nav>
+      <button data-view="pipeline" class="navbtn active">Pipeline</button>
+      <button data-view="hooks" class="navbtn">Ganchos</button>
+      <button data-view="generator" class="navbtn">Generador</button>
+      <button data-view="calendar" class="navbtn">Calendario</button>
+      <button data-view="stats" class="navbtn">Stats</button>
+    </nav>
+    <button id="logout" class="logout">Salir</button>
+  </header>
+  <main id="view"></main>
+  <div id="toast" class="toast hidden"></div>
+</div>
+
+<script src="js/api.js"></script>
+<script src="js/views/pipeline.js"></script>
+<script src="js/views/hooks.js"></script>
+<script src="js/views/generator.js"></script>
+<script src="js/views/calendar.js"></script>
+<script src="js/views/stats.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
