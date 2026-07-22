@@ -1,9 +1,9 @@
 // Router + login
 const VIEWS = {
   pipeline: PipelineView, hooks: HooksView, generator: GeneratorView,
-  calendar: CalendarView, stats: StatsView,
+  calendar: CalendarView, stats: StatsView, reels: ReelsView,
 };
-let current = "pipeline";
+let current = "reels";
 
 function showToast(msg) {
   const t = document.getElementById("toast");
