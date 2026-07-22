@@ -4,46 +4,31 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="google-site-verification" content="K84NloeKnNSUZEh2tZJZ8ApCzi1y6BLI8M8lRrvtXqA" />
+<meta name="description" content="yt-automation es una herramienta personal de automatización de contenido para canales de YouTube: organiza guiones, ganchos, calendario de publicación y sube videos al canal autorizado.">
 <title>yt-automation</title>
 <link rel="stylesheet" href="css/style.css">
 </head>
-<body>
-<div id="login" class="login-wrap">
-  <div class="login-card">
-    <div class="brand">yt-automation</div>
-    <p class="sub">Sistema de automatización para canales de YouTube faceless</p>
-    <label>API Token</label>
-    <input id="token" type="password" placeholder="pegá tu token del backend" autocomplete="off">
-    <label>API Base URL <span class="hint">(backend en Oracle)</span></label>
-    <input id="apiBase" type="text" value="https://yt-automation.146.181.39.4.sslip.io" placeholder="https://tu-dominio-coolify/api">
-    <button id="loginBtn">Entrar</button>
-    <p id="loginErr" class="err"></p>
-    <p class="foot">Backend deployado en Oracle vía Coolify. Frontend en InfinityFree.</p>
-  </div>
-</div>
+<body class="legal">
+<main class="card" style="max-width:760px;margin:40px auto;">
+  <h1>yt-automation</h1>
+  <p><strong>yt-automation</strong> es una herramienta de automatización de contenido para canales
+  de YouTube faceless. Organiza el pipeline de producción de video (idea → guion → audio →
+  edición → miniatura → publicado), mantiene una biblioteca de ganchos virales, genera guiones
+  con estructura Hormozi, y programa publicaciones en un calendario de contenido.</p>
 
-<div id="app" class="app hidden">
-  <header class="topbar">
-    <div class="logo">yt-automation</div>
-    <nav>
-      <button data-view="pipeline" class="navbtn active">Pipeline</button>
-      <button data-view="hooks" class="navbtn">Ganchos</button>
-      <button data-view="generator" class="navbtn">Generador</button>
-      <button data-view="calendar" class="navbtn">Calendario</button>
-      <button data-view="stats" class="navbtn">Stats</button>
-    </nav>
-    <button id="logout" class="logout">Salir</button>
-  </header>
-  <main id="view"></main>
-  <div id="toast" class="toast hidden"></div>
-</div>
+  <h2>¿Qué hace?</h2>
+  <ul>
+    <li>Pipeline kanban del video, de la idea a publicado.</li>
+    <li>Biblioteca de ganchos (manuales y scrapeados).</li>
+    <li>Generador de guiones asistido.</li>
+    <li>Calendario de publicaciones y estadísticas.</li>
+    <li>Con autorización de Google/YouTube, sube y gestiona videos en el canal conectado.</li>
+  </ul>
 
-<script src="js/api.js"></script>
-<script src="js/views/pipeline.js"></script>
-<script src="js/views/hooks.js"></script>
-<script src="js/views/generator.js"></script>
-<script src="js/views/calendar.js"></script>
-<script src="js/views/stats.js"></script>
-<script src="js/app.js"></script>
+  <p>Es una app de uso personal, operada por su dueño para gestionar su propio canal de YouTube.</p>
+
+  <p><a href="/app.html">Entrar a la app →</a></p>
+  <p><a href="/privacy.html">Política de Privacidad</a> · <a href="/terms.html">Condiciones del Servicio</a></p>
+</main>
 </body>
 </html>
